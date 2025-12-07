@@ -1,0 +1,32 @@
+* {
+  box-sizing: border-box;
+}
+
+.shopping-list li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background-color: #d8efd3;
+}
+.shopping-list li .item-name {
+  flex: 1;
+}
+
+.shopping-list li .delete-icon {
+  transform: scale(0);
+  transition: transform 200ms;
+  font-size: 30px !important;
+}
+.shopping-list li:hover .delete-icon {
+  transform: scale(1);
+  cursor: pointer;
+}
+
+.shopping-list li[product-completed] {
+  background-color: #ffd0d0;
+  transition: 0.3s;
+}
+.shopping-list li[product-completed] .item-name {
+  text-decoration: line-through;
+  color: #888;
+}
